@@ -19,7 +19,7 @@ services:
       - thredds-production
 
   thredds-production:
-    image: unidata/thredds-docker:5.10
+    image: unidata/thredds-docker:5.12
     container_name: thredds
     restart: always
 
